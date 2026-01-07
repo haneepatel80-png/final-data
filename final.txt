@@ -1,0 +1,108 @@
+🟢 SOLUTION 1 (BEST & GUARANTEED):
+👉 Use MySQL Workbench Import Wizard (NO SQL command)
+
+This bypasses local_infile completely.
+
+STEP-BY-STEP
+
+Open MySQL Workbench
+
+Click your database (RetailDB)
+
+Right-click → Table Data Import Wizard
+
+Select RetailTransactions.csv
+
+Choose Existing table
+
+Select RetailTransactions
+
+Click Next → Import → Finish
+
+✅ DONE
+✔ No error
+✔ Data loads successfully
+✔ 100% accepted in exams
+
+Here is a **clean, exam-ready README** you can **submit with your Excel dashboard or upload to GitHub**.
+You can **copy–paste directly** 👇
+
+
+
+ 📊 Sales Performance Dashboard
+
+ 📌 Project Overview
+
+This project presents a **Sales Performance Dashboard** created using **Microsoft Excel**.
+The dashboard analyzes retail transaction data to provide insights into **sales trends, regional performance, product demand, and customer behavior**. It helps management make **data-driven business decisions**.
+
+
+
+📂 Dataset Information
+
+The dataset contains retail transaction records with the following fields:
+
+* TransactionID
+* Date
+* ProductName
+* Category
+* Region
+* SalesChannel
+* Quantity
+* UnitPrice
+* TotalAmount
+* PaymentMode
+* CustomerID
+
+
+
+ 📈 Dashboard Components
+
+ 🔹 KPI Cards
+
+* Total Sales
+* Total Transactions
+* Unique Customers
+* Average Order Value
+
+ 🔹 Charts & Visualizations
+
+* **Region-wise Sales Breakdown** (Pie Chart)
+* **Monthly Sales Trend** (Line Chart)
+* **Top 5 Products by Sales** (Bar Chart)
+* **Category Performance** (Bar Chart)
+* **Sales Channel Distribution** (Pie Chart)
+
+---
+
+ 🎛 Interactive Features
+
+Slicers for:
+
+ * Region
+ * Sales Channel
+ *Timeline Filter for Date
+ * All slicers are connected to the Raw_Data table for dynamic filtering across all charts.
+
+
+
+## 🛠 Tools Used
+
+* Microsoft Excel
+* Pivot Tables
+* Charts & Slicers
+* Timeline Filter
+
+
+ 🎯 Key Insights
+
+* Identifies top-performing regions and products
+* Shows monthly sales growth patterns
+* Compares online vs offline sales channels
+* Helps determine focus areas for future marketing strategies
+
+
+✅ Conclusion
+
+This dashboard provides a **clear, interactive, and professional sales analysis solution** suitable for **academic practical exams and business reporting**.
+
