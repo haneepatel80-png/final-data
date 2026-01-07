@@ -1,0 +1,25 @@
+TransactionID,Date,ProductName,Category,Region,SalesChannel,Quantity,UnitPrice,TotalAmount,PaymentMode,CustomerID
+T001,2024-10-01,Laptop,Electronics,North,Online,1,55000,55000,Credit Card,C101
+T002,2024-10-02,Mobile Phone,Electronics,South,Offline,2,18000,36000,Cash,C102
+T003,2024-10-03,Headphones,Electronics,East,Online,3,2000,6000,UPI,C103
+T004,2024-10-04,Office Chair,Furniture,West,Offline,1,8500,8500,Cash,C104
+T005,2024-10-05,Notebook,Stationery,North,Offline,10,50,500,UPI,C105
+T006,2024-10-06,Laptop,Electronics,South,Online,1,56000,56000,Net Banking,C101
+T007,2024-10-07,Tablet,Electronics,East,Online,2,22000,44000,Credit Card,C106
+T008,2024-10-08,Sofa,Furniture,West,Offline,1,32000,32000,Cash,C107
+T009,2024-10-09,Pen,Stationery,North,Offline,20,20,400,UPI,C105
+T010,2024-10-10,Smart Watch,Electronics,South,Online,1,12000,12000,UPI,C108
+T011,2024-11-01,Laptop,Electronics,East,Offline,1,54000,54000,Credit Card,C109
+T012,2024-11-05,Mobile Phone,Electronics,West,Online,1,20000,20000,UPI,C102
+T013,2024-11-10,Desk,Furniture,North,Offline,1,15000,15000,Cash,C110
+T014,2024-11-15,Notebook,Stationery,South,Offline,15,50,750,UPI,C105
+T015,2024-11-20,Smart Watch,Electronics,East,Online,2,11500,23000,Net Banking,C108
+T016,2024-11-25,Tablet,Electronics,West,Online,1,21000,21000,Credit Card,C106
+T017,2024-12-01,Office Chair,Furniture,North,Offline,2,9000,18000,Cash,C104
+T018,2024-12-05,Pen,Stationery,East,Offline,30,20,600,UPI,C111
+T019,2024-12-10,Mobile Phone,Electronics,South,Online,1,19500,19500,Credit Card,C112
+T020,2024-12-15,Laptop,Electronics,West,Online,1,57000,57000,Net Banking,C101
+T021,2024-12-20,Tablet,Electronics,North,Online,1,21500,21500,Credit Card,C106
+T022,2024-12-25,Smart Watch,Electronics,South,Offline,1,11800,11800,Cash,C108
+T023,2024-12-28,Desk,Furniture,East,Offline,1,15500,15500,Cash,C110
+T024,2024-12-30,Notebook,Stationery,West,Offline,12,50,600,UPI,C105
